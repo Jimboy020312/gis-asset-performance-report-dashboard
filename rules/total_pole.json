@@ -1,0 +1,21 @@
+{
+  "Total Pole": [
+    {
+      "source_files": ["Pole_Location.dbf"],
+      "filters": [
+        {
+          "column": "STATUS",
+          "operator": "=",
+          "value": "Existing"
+        },
+        {
+          "column": "OWNER_TYPE",
+          "operator": "=",
+          "value": "TNB"
+        }
+      ],
+      "group_by": "OPERATIONA",
+      "operation": "count"
+    }
+  ]
+}

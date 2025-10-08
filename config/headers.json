@@ -1,0 +1,32 @@
+{
+  "headers": [
+    "Month / Year",
+    "State",
+    "Business Area Number",
+    "Station",
+    "Total PMU",
+    "Total PPU",
+    "Total SSU",
+    "Total PE",
+    "Total VCB",
+    "Total Compact Sub",
+    "Total RMU",
+    "Total MVUG Length (km)",
+    "Total MVOH Length (km)",
+    "Total LVUG Length (km)",
+    "Total LVOH Length (km)",
+    "Total MV Customer",
+    "Total LV Customer",
+    "Total OPC Customer",
+    "Total LPC Customer",
+    "Total Streetlight",
+    "Total Pole",
+    "Total LVDB / FP",
+    "Total Distribution Transformer",
+    "Total Main Transformer",
+    "Total Power Transformer",
+    "Total Distribution Transformer Capacity (MVA)",
+    "Total Main Transformer Capacity (MVA)",
+    "Total Power Transformer Capacity (MVA)"
+  ]
+}

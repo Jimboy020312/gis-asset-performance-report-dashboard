@@ -1,0 +1,15 @@
+{
+  "Total LVUG Length (km)": [
+    {
+      "source_files": ["EO_CABLE_SEGMENT_INST_WGS84.dbf"],
+      "filters": [
+        { "column": "STATUS", "operator": "=", "value": "Existing" },
+        { "column": "OWNER_TYPE", "operator": "=", "value": "TNB" },
+        { "column": "NETWORK_TY", "operator": "=", "value": "LV" }
+      ],
+      "group_by": "CGIS_OP_AR",
+      "sum_column": "CALCULATED",
+      "divide_by": 1000
+    }
+  ]
+}

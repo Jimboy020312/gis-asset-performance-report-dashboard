@@ -1,0 +1,18 @@
+{
+  "Total Distribution Transformer": [
+    {
+      "source_files": ["Transformer_Installation_Location.dbf"],
+      "filters": [
+        { "column": "STATUS", "operator": "=", "value": "Existing" },
+        { "column": "OWNER_TYPE", "operator": "=", "value": "TNB" },
+        {
+          "column": "TNB_DEVICE",
+          "operator": "=",
+          "value": "Distribution Transformer"
+        }
+      ],
+      "group_by": "OPERATIONA",
+      "operation": "count"
+    }
+  ]
+}

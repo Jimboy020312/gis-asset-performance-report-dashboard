@@ -1,0 +1,9 @@
+{
+  "Total MV Customer": [
+    {
+      "source_files": ["MV_Customer_Location.dbf"],
+      "operation": "count",
+      "group_by": "BA_NUMBER"
+    }
+  ]
+}

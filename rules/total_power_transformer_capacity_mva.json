@@ -1,0 +1,19 @@
+{
+  "Total Power Transformer Capacity (MVA)": [
+    {
+      "source_files": ["Transformer_Installation_Location.dbf"],
+      "filters": [
+        { "column": "STATUS", "operator": "=", "value": "Existing" },
+        { "column": "OWNER_TYPE", "operator": "=", "value": "TNB" },
+        {
+          "column": "TNB_DEVICE",
+          "operator": "=",
+          "value": "Power Transformer"
+        }
+      ],
+      "sum_column": "CAPACITY",
+      "divide_by": 1000,
+      "group_by": "OPERATIONA"
+    }
+  ]
+}

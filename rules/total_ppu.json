@@ -1,0 +1,13 @@
+{
+  "Total PPU": [
+    {
+      "source_files": ["Substation_Location.dbf"],
+      "filters": [
+        { "column": "STATUS", "operator": "=", "value": "Existing" },
+        { "column": "OWNER_TYPE", "operator": "=", "value": "TNB" },
+        { "column": "DEVICE_TYP", "operator": "=", "value": "PPU" }
+      ],
+      "group_by": "OPERATIONA"
+    }
+  ]
+}

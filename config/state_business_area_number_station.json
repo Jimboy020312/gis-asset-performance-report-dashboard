@@ -1,0 +1,138 @@
+{
+    "JOHOR": [
+        {"Business Area Number": "6330", "Station": "BATU PAHAT"},
+        {"Business Area Number": "6340", "Station": "JOHOR BAHRU"},
+        {"Business Area Number": "6346", "Station": "JOHOR JAYA"},
+        {"Business Area Number": "6360", "Station": "KLUANG"},
+        {"Business Area Number": "6341", "Station": "KOTA TINGGI"},
+        {"Business Area Number": "6342", "Station": "KULAI"},
+        {"Business Area Number": "6361", "Station": "MERSING"},
+        {"Business Area Number": "6350", "Station": "MUAR"},
+        {"Business Area Number": "6345", "Station": "PASIR GUDANG"},
+        {"Business Area Number": "6333", "Station": "PONTIAN"},
+        {"Business Area Number": "6352", "Station": "SEGAMAT"},
+        {"Business Area Number": "6353", "Station": "TANGKAK"}
+    ],
+    "KEDAH": [
+        {"Business Area Number": "6240", "Station": "ALOR SETAR"},
+        {"Business Area Number": "6292", "Station": "BALING"},
+        {"Business Area Number": "6295", "Station": "BANDAR BAHARU"},
+        {"Business Area Number": "6244", "Station": "GUAR CHEMPEDAK"},
+        {"Business Area Number": "6242", "Station": "JITRA"},
+        {"Business Area Number": "6245", "Station": "KUALA NERANG"},
+        {"Business Area Number": "6294", "Station": "KULIM"},
+        {"Business Area Number": "6243", "Station": "LANGKAWI"},
+        {"Business Area Number": "6246", "Station": "PENDANG"},
+        {"Business Area Number": "6293", "Station": "SIK"},
+        {"Business Area Number": "6290", "Station": "SUNGAI PETANI"}
+    ],
+    "KELANTAN": [
+        {"Business Area Number": "6416", "Station": "BACHOK"},
+        {"Business Area Number": "6414", "Station": "GUA MUSANG"},
+        {"Business Area Number": "6461", "Station": "JELI"},
+        {"Business Area Number": "6410", "Station": "KOTA BHARU"},
+        {"Business Area Number": "6411", "Station": "KUALA KRAI"},
+        {"Business Area Number": "6419", "Station": "MACHANG"},
+        {"Business Area Number": "6412", "Station": "PASIR MAS"},
+        {"Business Area Number": "6413", "Station": "PASIR PUTEH"},
+        {"Business Area Number": "6417", "Station": "TANAH MERAH"},
+        {"Business Area Number": "6415", "Station": "TUMPAT"}
+    ],
+    "KUALA LUMPUR": [
+        {"Business Area Number": "6121", "Station": "KUALA LUMPUR BARAT"},
+        {"Business Area Number": "6123", "Station": "KUALA LUMPUR PUSAT"},
+        {"Business Area Number": "6124", "Station": "KUALA LUMPUR SELATAN"},
+        {"Business Area Number": "6122", "Station": "KUALA LUMPUR TIMUR"}
+    ],
+    "MELAKA": [
+        {"Business Area Number": "6315", "Station": "ALOR GAJAH"},
+        {"Business Area Number": "6317", "Station": "MASJID TANAH"},
+        {"Business Area Number": "6310", "Station": "MELAKA BARAT"},
+        {"Business Area Number": "6316", "Station": "MELAKA TIMUR"},
+        {"Business Area Number": "6318", "Station": "MERLIMAU"}
+    ],
+    "NEGERI SEMBILAN": [
+        {"Business Area Number": "6328", "Station": "BAHAU"},
+        {"Business Area Number": "6329", "Station": "GEMAS"},
+        {"Business Area Number": "6322", "Station": "KUALA KLAWANG"},
+        {"Business Area Number": "6327", "Station": "KUALA PILAH"},
+        {"Business Area Number": "6326", "Station": "NILAI"},
+        {"Business Area Number": "6324", "Station": "PORT DICKSON"},
+        {"Business Area Number": "6325", "Station": "REMBAU"},
+        {"Business Area Number": "6320", "Station": "SEREMBAN"},
+        {"Business Area Number": "6321", "Station": "TAMPIN"}
+    ],
+    "PAHANG": [
+        {"Business Area Number": "6431", "Station": "BENTONG"},
+        {"Business Area Number": "6215", "Station": "CAMERON HIGHLANDS"},
+        {"Business Area Number": "6426", "Station": "GEBENG"},
+        {"Business Area Number": "6452", "Station": "JENGKA"},
+        {"Business Area Number": "6453", "Station": "JERANTUT"},
+        {"Business Area Number": "6433", "Station": "KUALA LIPIS"},
+        {"Business Area Number": "6420", "Station": "KUANTAN"},
+        {"Business Area Number": "6451", "Station": "MARAN"},
+        {"Business Area Number": "6425", "Station": "MUADZAM SHAH"},
+        {"Business Area Number": "6422", "Station": "PEKAN"},
+        {"Business Area Number": "6430", "Station": "RAUB"},
+        {"Business Area Number": "6424", "Station": "ROMPIN"},
+        {"Business Area Number": "6450", "Station": "TEMERLOH"},
+        {"Business Area Number": "6455", "Station": "TIOMAN"},
+        {"Business Area Number": "6454", "Station": "TRIANG"}
+    ],
+    "PERAK": [
+        {"Business Area Number": "6224", "Station": "BAGAN SERAI"},
+        {"Business Area Number": "6221", "Station": "BATU GAJAH"},
+        {"Business Area Number": "6212", "Station": "BIDOR"},
+        {"Business Area Number": "6223", "Station": "GERIK"},
+        {"Business Area Number": "6252", "Station": "HUTAN MELINTANG"},
+        {"Business Area Number": "6210", "Station": "IPOH"},
+        {"Business Area Number": "6211", "Station": "KAMPAR"},
+        {"Business Area Number": "6222", "Station": "KUALA KANGSAR"},
+        {"Business Area Number": "6218", "Station": "SERI ISKANDAR"},
+        {"Business Area Number": "6227", "Station": "SRI MANJUNG"},
+        {"Business Area Number": "6225", "Station": "SUNGAI SIPUT"},
+        {"Business Area Number": "6220", "Station": "TAIPING"},
+        {"Business Area Number": "6213", "Station": "TANJONG MALIM"},
+        {"Business Area Number": "6250", "Station": "TELUK INTAN"},
+        {"Business Area Number": "6219", "Station": "ULU KINTA"}
+    ],
+    "PERLIS": [
+        {"Business Area Number": "6201", "Station": "KANGAR"}
+    ],
+    "PULAU PINANG": [
+        {"Business Area Number": "6261", "Station": "BAYAN BARU"},
+        {"Business Area Number": "6230", "Station": "BERTAM"},
+        {"Business Area Number": "6232", "Station": "NIBONG TEBAL"},
+        {"Business Area Number": "6260", "Station": "PULAU PINANG"},
+        {"Business Area Number": "6231", "Station": "SEBERANG JAYA"}
+    ],
+    "PUTRAJAYA & CYBERJAYA": [
+        {"Business Area Number": "6103", "Station": "PUTRAJAYA & CYBERJAYA"}
+    ],
+    "SELANGOR": [
+        {"Business Area Number": "6180", "Station": "BANGI"},
+        {"Business Area Number": "6142", "Station": "BANTING"},
+        {"Business Area Number": "6153", "Station": "CHERAS"},
+        {"Business Area Number": "6140", "Station": "KLANG"},
+        {"Business Area Number": "6141", "Station": "KUALA SELANGOR"},
+        {"Business Area Number": "6143", "Station": "PELABUHAN KLANG"},
+        {"Business Area Number": "6130", "Station": "PETALING JAYA"},
+        {"Business Area Number": "6132", "Station": "PUCHONG"},
+        {"Business Area Number": "6150", "Station": "RAWANG"},
+        {"Business Area Number": "6147", "Station": "SEPANG"},
+        {"Business Area Number": "6160", "Station": "SHAH ALAM"},
+        {"Business Area Number": "6131", "Station": "SUBANG JAYA"},
+        {"Business Area Number": "6144", "Station": "SUNGAI BESAR"}
+    ],
+    "TERENGGANU": [
+        {"Business Area Number": "6447", "Station": "AMBS"},
+        {"Business Area Number": "6443", "Station": "BESUT"},
+        {"Business Area Number": "6442", "Station": "DUNGUN"},
+        {"Business Area Number": "6441", "Station": "KEMAMAN"},
+        {"Business Area Number": "6445", "Station": "KERTEH"},
+        {"Business Area Number": "6446", "Station": "KUALA BERANG"},
+        {"Business Area Number": "6440", "Station": "KUALA TERENGGANU"},
+        {"Business Area Number": "6448", "Station": "MARANG"},
+        {"Business Area Number": "6444", "Station": "SETIU"}
+    ]
+}

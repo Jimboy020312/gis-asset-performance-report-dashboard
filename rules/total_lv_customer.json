@@ -1,0 +1,9 @@
+{
+  "Total LV Customer": [
+    {
+      "source_files": ["LV_Customer_Location.dbf"],
+      "operation": "count",
+      "group_by": "BA_NUMBER"
+    }
+  ]
+}

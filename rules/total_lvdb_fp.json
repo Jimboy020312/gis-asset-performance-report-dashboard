@@ -1,0 +1,23 @@
+{
+  "Total LVDB / FP": [
+    {
+      "source_files": [
+        "Cabinet_Location.dbf"
+      ],
+      "filters": [
+        {
+          "column": "STATUS",
+          "operator": "=",
+          "value": "Existing"
+        },
+        {
+          "column": "OWNER_TYPE",
+          "operator": "=",
+          "value": "TNB"
+        }
+      ],
+      "group_by": "OPERATIONA",
+      "operation": "count"
+    }
+  ]
+}

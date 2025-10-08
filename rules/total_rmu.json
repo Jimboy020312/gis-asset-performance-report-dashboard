@@ -1,0 +1,8 @@
+{
+  "Total RMU": [
+    {
+      "formula": "Total PE - Total VCB - Total Compact Sub",
+      "group_by": "OPERATIONA"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "Total OPC Customer": [
+    {
+      "source_files": ["MV_Customer_Location.dbf", "LV_Customer_Location.dbf"],
+      "filters": [
+        {
+          "column": "BCRM_VOLTA",
+          "operator": "=",
+          "value": ["01", "02", "03"]
+        }
+      ],
+      "group_by": "BA_NUMBER",
+      "operation": "count"
+    }
+  ]
+}

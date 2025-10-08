@@ -1,0 +1,18 @@
+{
+  "Total Compact Sub": [
+    {
+      "source_files": ["Substation_Location.dbf"],
+      "filters": [
+        { "column": "STATUS", "operator": "=", "value": "Existing" },
+        { "column": "OWNER_TYPE", "operator": "=", "value": "TNB" },
+        { "column": "DEVICE_TYP", "operator": "=", "value": "PE" },
+        {
+          "column": "ORCL_TYPE",
+          "operator": "startswith",
+          "value": ["COMPACT"]
+        }
+      ],
+      "group_by": "OPERATIONA"
+    }
+  ]
+}

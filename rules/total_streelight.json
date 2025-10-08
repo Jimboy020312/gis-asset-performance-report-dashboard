@@ -1,0 +1,23 @@
+{
+  "Total Streetlight": [
+    {
+      "source_files": [
+        "Street_Light_Location.dbf"
+      ],
+      "filters": [
+        {
+          "column": "LIFECYCLE_",
+          "operator": "=",
+          "value": "Existing"
+        },
+        {
+          "column": "OWNER_TYPE",
+          "operator": "=",
+          "value": "TNB"
+        }
+      ],
+      "group_by": "OPERATIONA",
+      "operation": "count"
+    }
+  ]
+}
